@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="423 Dumping junk removal. Call 423-741-5451 for a cleanup quote.">
+  <title>423 Dumping | Junk Removal Made Easy</title>
+  <style>
+    :root {
+      --ink: #17231c;
+      --green: #b7ef45;
+      --green-dark: #8dc52b;
+      --paper: #f6f7f2;
+      --muted: #68716a;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      background: var(--ink); color: white; position: sticky; top: 0; z-index: 5;
+      border-bottom: 1px solid #ffffff20;
+    }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 950; letter-spacing: -.04em; font-size: 1.25rem; }
+    .brand-mark {
+      width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px;
+      background: var(--green); color: var(--ink); font-size: 1.2rem;
+    }
+    .navlinks { display: flex; align-items: center; gap: 28px; color: #e1e8e2; font-size: .93rem; }
+    .navlinks a:hover { color: var(--green); }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 9px;
+      border: 0; border-radius: 999px; padding: 14px 22px; font-weight: 850;
+      background: var(--green); color: var(--ink); cursor: pointer; transition: transform .18s, background .18s;
+    }
+    .btn:hover { transform: translateY(-2px); background: #c8ff62; }
+    .btn.dark { background: var(--ink); color: white; }
+    .btn.dark:hover { background: #2a3b30; }
+    .hero { background: var(--ink); color: white; overflow: hidden; position: relative; }
+    .hero::after {
+      content: ""; position: absolute; width: 480px; height: 480px; right: -140px; top: -150px;
+      border: 1px solid #b7ef452e; border-radius: 50%; box-shadow: 0 0 0 45px #b7ef4510, 0 0 0 90px #b7ef450a;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 52px; padding: 82px 0 92px; position: relative; z-index: 1; }
+    .eyebrow { color: var(--green); text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 900; }
+    h1 { font-size: clamp(3rem, 6.5vw, 5.7rem); line-height: .99; letter-spacing: -.065em; margin: 18px 0 24px; max-width: 720px; }
+    h1 span { color: var(--green); }
+    .hero p { max-width: 560px; color: #d2dad4; font-size: 1.12rem; margin: 0 0 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; }
+    .hero-note { color: #b9c4bc; font-size: .86rem; margin-top: 20px; }
+    .hero-art { min-height: 365px; display: grid; place-items: center; position: relative; }
+    .truck-card {
+      width: min(100%, 440px); aspect-ratio: 1 / .86; border-radius: 32px; background: var(--green);
+      color: var(--ink); display: flex; align-items: center; justify-content: center; position: relative;
+      transform: rotate(3deg); box-shadow: 22px 24px 0 #ffffff0c;
+    }
+    .truck-card svg { width: 90%; max-width: 420px; height: auto; }
+    .sticker {
+      position: absolute; bottom: 22px; left: -8px; transform: rotate(-7deg); background: white;
+      color: var(--ink); border-radius: 14px; padding: 12px 16px; font-weight: 950; box-shadow: 0 8px 28px #0003;
+    }
+    .section { padding: 82px 0; }
+    .section-head { max-width: 680px; margin-bottom: 38px; }
+    .section-head h2 { font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -.055em; line-height: 1.05; margin: 12px 0; }
+    .section-head p { color: var(--muted); margin: 0; font-size: 1.05rem; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service {
+      background: white; border: 1px solid #e7eae2; border-radius: 22px; padding: 27px;
+      min-height: 220px; transition: transform .2s, box-shadow .2s;
+    }
+    .service:hover { transform: translateY(-4px); box-shadow: 0 16px 38px #17231c0d; }
+    .service-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; background: #eef8dc; font-size: 1.45rem; }
+    .service h3 { font-size: 1.2rem; margin: 18px 0 8px; }
+    .service p { color: var(--muted); margin: 0; font-size: .96rem; }
+    .band { background: var(--green); padding: 52px 0; }
+    .band-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .band h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); letter-spacing: -.05em; line-height: 1.05; margin: 0 0 10px; }
+    .band p { margin: 0; color: #334127; }
+    .band .btn { background: var(--ink); color: white; white-space: nowrap; }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+    .step { border-top: 2px solid #dce2d7; padding-top: 22px; }
+    .step-num { color: var(--green-dark); font-weight: 950; font-size: .85rem; letter-spacing: .1em; }
+    .step h3 { margin: 10px 0 8px; font-size: 1.2rem; }
+    .step p { color: var(--muted); margin: 0; }
+    .contact { background: #e9eee5; }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+    .contact h2 { font-size: clamp(2.2rem, 4vw, 3.5rem); line-height: 1.03; letter-spacing: -.055em; margin: 12px 0 18px; }
+    .contact-copy p { color: var(--muted); }
+    .phone-card { display: inline-flex; align-items: center; gap: 12px; background: white; padding: 15px 18px; border-radius: 16px; margin-top: 14px; font-weight: 900; }
+    form { background: white; border-radius: 24px; padding: 28px; box-shadow: 0 16px 40px #17231c0b; }
+    form h3 { margin: 0 0 18px; font-size: 1.35rem; }
+    .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: block; font-weight: 800; font-size: .86rem; margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%; border: 1px solid #d9dfd6; border-radius: 11px; padding: 13px 14px;
+      font: inherit; color: var(--ink); background: #fcfdfb; outline: none;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--green-dark); box-shadow: 0 0 0 3px #b7ef4538; }
+    .field { margin-bottom: 14px; }
+    .full { grid-column: 1 / -1; }
+    textarea { min-height: 105px; resize: vertical; }
+    .form-note { font-size: .8rem; color: var(--muted); margin: 12px 0 0; }
+    footer { background: var(--ink); color: #d2dad4; padding: 30px 0; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; }
+    .footer-inner small { color: #9eaaa1; }
+    @media (max-width: 800px) {
+      .navlinks { display: none; }
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-grid { padding: 64px 0; }
+      .hero-art { min-height: 280px; }
+      .truck-card { max-width: 360px; }
+      .services { grid-template-columns: repeat(2, 1fr); }
+      .band-inner { align-items: flex-start; flex-direction: column; }
+      .steps { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(100% - 28px, 1120px); }
+      .nav { min-height: 68px; }
+      .brand { font-size: 1.08rem; }
+      .nav .btn { padding: 11px 14px; font-size: .86rem; }
+      .hero-grid { padding: 54px 0 62px; }
+      .services { grid-template-columns: 1fr; }
+      .fields { grid-template-columns: 1fr; }
+      .section { padding: 62px 0; }
+      form { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="423 Dumping home">
+        <span class="brand-mark">JJ</span><span>423 DUMPING</span>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Get a quote</a>
+      </nav>
+      <a class="btn" href="tel:4237415451">☎ Call Now</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Junk removal made easy</div>
+          <h1>You point.<br>We <span>haul.</span></h1>
+          <p>Clear out the clutter and get your space back. From a single bulky item to a bigger cleanout, 423 Dumping is ready to help.</p>
+          <div class="hero-actions">
+            <a class="btn" href="tel:4237415451">Call 423-741-5451 <span aria-hidden="true">→</span></a>
+            <a class="btn dark" href="#contact">Request a Quote</a>
+          </div>
+          <div class="hero-note">Straightforward service. A cleaner space. Less hassle.</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a junk removal truck">
+          <div class="truck-card">
+            <svg viewBox="0 0 500 360" role="img" aria-label="423 Dumping haul-away truck illustration">
+              <g fill="#17231c">
+                <path d="M55 103h245v143H55z" rx="12"/>
+                <path d="M300 155h75l66 71v20H300z"/>
+                <path d="M337 171h31l43 47h-74z" fill="#b7ef45"/>
+                <rect x="76" y="126" width="204" height="15" rx="7" fill="#b7ef45"/>
+                <rect x="76" y="151" width="160" height="9" rx="4" fill="#f6f7f2" opacity=".9"/>
+                <rect x="76" y="169" width="184" height="9" rx="4" fill="#f6f7f2" opacity=".9"/>
+                <rect x="76" y="187" width="132" height="9" rx="4" fill="#f6f7f2" opacity=".9"/>
+                <path d="M50 246h398v20H50z"/>
+              </g>
+              <g fill="#f6f7f2" stroke="#17231c" stroke-width="9">
+                <circle cx="139" cy="266" r="37"/><circle cx="365" cy="266" r="37"/>
+              </g>
+              <g fill="#17231c"><circle cx="139" cy="266" r="13"/><circle cx="365" cy="266" r="13"/></g>
+              <path d="M97 80l29-34 27 29 34-48 38 53 26-24 28 47H82z" fill="#17231c"/>
+              <text x="177" y="221" text-anchor="middle" font-size="24" font-weight="900" fill="#b7ef45">423</text>
+              <text x="177" y="240" text-anchor="middle" font-size="15" font-weight="900" fill="#b7ef45">DUMPING</text>
+            </svg>
+          </div>
+          <div class="sticker">LESS CLUTTER. MORE ROOM.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we haul</div>
+          <h2>Make room for what matters.</h2>
+          <p>Tell us what needs to go. We’ll help you figure out the next step.</p>
+        </div>
+        <div class="services">
+          <article class="service"><div class="service-icon">🛋️</div><h3>Furniture & bulky items</h3><p>Old couches, mattresses, tables, and other large items taking up space.</p></article>
+          <article class="service"><div class="service-icon">📦</div><h3>Household junk</h3><p>Everyday clutter, boxes, and unwanted items that have piled up.</p></article>
+          <article class="service"><div class="service-icon">🧹</div><h3>Garage & shed cleanouts</h3><p>Get your storage areas back and make room to use them again.</p></article>
+          <article class="service"><div class="service-icon">🏡</div><h3>Move-out cleanups</h3><p>Clear away unwanted belongings as you prepare for a move or fresh start.</p></article>
+          <article class="service"><div class="service-icon">🪑</div><h3>Office & workspace</h3><p>Remove unwanted furniture and miscellaneous items from your workspace.</p></article>
+          <article class="service"><div class="service-icon">➕</div><h3>And more</h3><p>Not sure if we take it? Give us a call and describe what you need removed.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap band-inner">
+        <div><h2>That pile isn’t moving itself.</h2><p>Let’s get your cleanup started.</p></div>
+        <a class="btn" href="tel:4237415451">Call 423 Dumping →</a>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Simple as 1–2–3</div>
+          <h2>From cluttered to cleared.</h2>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-num">STEP 01</div><h3>Tell us what you’ve got</h3><p>Call or send a quote request with a quick description of the items.</p></article>
+          <article class="step"><div class="step-num">STEP 02</div><h3>Get your quote</h3><p>We’ll discuss the job and provide a quote before work begins.</p></article>
+          <article class="step"><div class="step-num">STEP 03</div><h3>Enjoy your space</h3><p>Once the job is agreed on, we’ll help get the unwanted items out of your way.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <div class="eyebrow">Get started</div>
+          <h2>Ready to ditch the junk?</h2>
+          <p>Give us a call or send a few details about your cleanup. We’ll get back to you to discuss your job.</p>
+          <a class="phone-card" href="tel:4237415451"><span aria-hidden="true">☎</span><span>423-741-5451</span></a>
+        </div>
+        <form id="quote-form">
+          <h3>Request a quote</h3>
+          <div class="fields">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Name"></div>
+            <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your number"></div>
+            <div class="field full"><label for="service">What do you need removed?</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service</option><option>Furniture or bulky items</option><option>Household junk</option><option>Garage or shed cleanout</option><option>Move-out cleanup</option><option>Office or workspace</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field full"><label for="details">Job details (optional)</label><textarea id="details" name="details" placeholder="Tell us a little about the items and where they are."></textarea></div>
+          </div>
+          <button class="btn" type="submit">Prepare quote request →</button>
+          <p class="form-note">This demo form opens your email app with the request ready to send. You can also call us directly.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark">JJ</span><span>423 DUMPING</span></a>
+      <small>© <span id="year"></span> 423 Dumping. All rights reserved.</small>
+      <a href="tel:4237415451">423-741-5451</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("quote-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const subject = encodeURIComponent("Junk removal quote request — " + data.get("name"));
+      const body = encodeURIComponent(
+        "Name: " + data.get("name") + "\nPhone: " + data.get("phone") +
+        "\nService: " + data.get("service") + "\nDetails: " + (data.get("details") || "Not provided")
+      );
+      window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+</html>
